@@ -1,0 +1,10 @@
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+SQLAlchemy==2.0.40
+psycopg[binary]==3.2.9
+python-multipart==0.0.20
+scikit-learn==1.6.1
+numpy==2.2.5
+psutil==7.0.0
+httpx==0.28.1
+pytest==8.3.5
